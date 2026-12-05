@@ -61,7 +61,7 @@ h1,h2,h3{font-family:var(--hf);font-weight:400;line-height:1.15;letter-spacing:0
 .orbit i{position:absolute;top:-6px;left:50%;width:12px;height:12px;border-radius:50%;background:var(--cream);box-shadow:0 0 14px var(--cream)}
 .orbit.o2 i{background:var(--hot2);box-shadow:0 0 14px var(--hot)}
 @keyframes spin{to{transform:translate(-50%,-50%) rotate(360deg)}}
-.chip{position:absolute;z-index:3;padding:4px 10px;border-radius:999px;background:rgba(30,14,18,.8);border:1px solid var(--line);font:600 12px/1.4 var(--bf);direction:ltr;backdrop-filter:blur(6px);animation:float 5s ease-in-out infinite}
+.chip{display:none;position:absolute;z-index:3;padding:4px 10px;border-radius:999px;background:rgba(30,14,18,.8);border:1px solid var(--line);font:600 12px/1.4 var(--bf);direction:ltr;backdrop-filter:blur(6px);animation:float 5s ease-in-out infinite}
 .chip.c1{top:12%;right:0}.chip.c2{top:44%;left:-2px;animation-delay:-2s}.chip.c3{bottom:12%;right:2px;animation-delay:-3.5s}
 @keyframes float{50%{transform:translateY(-8px)}}
 .txt{text-align:center}
@@ -173,6 +173,7 @@ footer a:hover{color:var(--hot2)}
 .wa::before{content:"";position:absolute;inset:0;border-radius:inherit;border:2px solid var(--hot);animation:ring 2.4s infinite}
 @keyframes ring{from{transform:scale(1);opacity:.9}to{transform:scale(1.25);opacity:0}}
 @media (min-width:760px){
+  .chip{display:block}
   .links{display:flex}
   .nav .menu{display:none}
   .hero .wrap{grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);align-items:center;gap:40px;padding-block:30px}
